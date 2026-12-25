@@ -42,7 +42,7 @@ jobs:
 
       - name: Post Coverage Summary
         if: github.event_name == 'pull_request'
-        uses: marocchino/sticky-pull-request-comment@0ea0beb66eb9baf113663a64ec522f60e49231c0
+        uses: marocchino/sticky-pull-request-comment@c3e6139e1aa911ef0265c0fbefdcf036f68acdfe
         continue-on-error: true
         with:
           header: coverage
